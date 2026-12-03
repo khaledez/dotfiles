@@ -66,6 +66,8 @@
 	path = ~/Bitlab/gitconfig
 [includeIf "gitdir:~/Upwork/"]
 	path = ~/Upwork/gitconfig
+[includeIf "gitdir:~/Work/IKSight"]
+	path = ~/Work/IKSight/gitconfig
 
 [credential "https://github.com"]
 	helper = 
